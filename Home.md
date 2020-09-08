@@ -4,8 +4,8 @@ Welcome to the Recycle wiki!
 This application is intended to provide a campus-specific resource that informs users where to recycle certain objects on campus and allow students to register for campus-specific environmental events.  The application will be a cross-platform application, complete with an admin portal that will be used by administrators to manage events and information stored within the application.  
 
 # Application Information
-The application is being built using ionic 4, with node version v6.17.1, and npm version 3.10.10.
-Will also be using MariaDB and ______  
+The application is being built using ionic 4.0.0, with node version v6.17.1, and npm version 3.10.10.
+Will also be using MariaDB and PHP for database construction
 
 # Functionalities
 As of now our current list of functionalities include three major roles who must be able to complete the following:
